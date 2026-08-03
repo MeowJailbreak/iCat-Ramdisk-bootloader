@@ -1,4 +1,3 @@
-# iCat-Ramdisk-bootloader
-The first iOS 1-11 Ramdisk booter.
-Made by palera1n hype on tiktok.
-NO BLUID FOR MOMENT !
+furreto linux
+VER 1.0.2
+asure paws
